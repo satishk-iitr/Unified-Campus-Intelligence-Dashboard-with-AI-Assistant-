@@ -1,0 +1,710 @@
+{
+  "courses": [
+    {
+      "code": "CS101",
+      "name": "Introduction to Computer Science",
+      "department": "Computer Science",
+      "credits": 4,
+      "instructor": "Dr. Rajesh Iyer",
+      "schedule": {"day": "Monday, Wednesday, Friday", "time": "9:00 AM - 10:00 AM", "room": "LH-101"},
+      "description": "Foundational course covering programming fundamentals, data types, control structures, and basic algorithms using Python.",
+      "prerequisites": [],
+      "semester": "Fall 2026",
+      "max_enrollment": 120,
+      "current_enrollment": 115
+    },
+    {
+      "code": "CS201",
+      "name": "Data Structures and Algorithms",
+      "department": "Computer Science",
+      "credits": 4,
+      "instructor": "Dr. Sunita Verma",
+      "schedule": {"day": "Tuesday, Thursday", "time": "10:00 AM - 11:30 AM", "room": "LH-201"},
+      "description": "Study of fundamental data structures including arrays, linked lists, trees, graphs, and algorithm design paradigms.",
+      "prerequisites": ["CS101"],
+      "semester": "Fall 2026",
+      "max_enrollment": 90,
+      "current_enrollment": 88
+    },
+    {
+      "code": "CS301",
+      "name": "Database Management Systems",
+      "department": "Computer Science",
+      "credits": 4,
+      "instructor": "Prof. Amit Kulkarni",
+      "schedule": {"day": "Monday, Wednesday", "time": "11:00 AM - 12:30 PM", "room": "LH-301"},
+      "description": "Relational database design, SQL, normalization, transaction management, and introduction to NoSQL databases.",
+      "prerequisites": ["CS201"],
+      "semester": "Fall 2026",
+      "max_enrollment": 80,
+      "current_enrollment": 72
+    },
+    {
+      "code": "CS302",
+      "name": "Operating Systems",
+      "department": "Computer Science",
+      "credits": 4,
+      "instructor": "Dr. Meena Sharma",
+      "schedule": {"day": "Tuesday, Thursday", "time": "2:00 PM - 3:30 PM", "room": "LH-302"},
+      "description": "Process management, memory management, file systems, synchronization, deadlocks, and virtualization concepts.",
+      "prerequisites": ["CS201"],
+      "semester": "Fall 2026",
+      "max_enrollment": 80,
+      "current_enrollment": 78
+    },
+    {
+      "code": "CS401",
+      "name": "Machine Learning",
+      "department": "Computer Science",
+      "credits": 4,
+      "instructor": "Dr. Arun Krishnamurthy",
+      "schedule": {"day": "Monday, Wednesday, Friday", "time": "2:00 PM - 3:00 PM", "room": "LH-401"},
+      "description": "Supervised and unsupervised learning, neural networks, decision trees, SVMs, and practical applications with Python.",
+      "prerequisites": ["CS201", "MA201"],
+      "semester": "Fall 2026",
+      "max_enrollment": 70,
+      "current_enrollment": 68
+    },
+    {
+      "code": "CS402",
+      "name": "Computer Networks",
+      "department": "Computer Science",
+      "credits": 3,
+      "instructor": "Prof. Deepak Nair",
+      "schedule": {"day": "Tuesday, Thursday", "time": "11:00 AM - 12:30 PM", "room": "LH-402"},
+      "description": "OSI and TCP/IP models, routing protocols, network security, socket programming, and wireless networks.",
+      "prerequisites": ["CS302"],
+      "semester": "Fall 2026",
+      "max_enrollment": 75,
+      "current_enrollment": 65
+    },
+    {
+      "code": "CS403",
+      "name": "Artificial Intelligence",
+      "department": "Computer Science",
+      "credits": 3,
+      "instructor": "Dr. Arun Krishnamurthy",
+      "schedule": {"day": "Monday, Wednesday", "time": "4:00 PM - 5:30 PM", "room": "LH-403"},
+      "description": "Search algorithms, knowledge representation, planning, natural language processing, and expert systems.",
+      "prerequisites": ["CS201"],
+      "semester": "Fall 2026",
+      "max_enrollment": 60,
+      "current_enrollment": 55
+    },
+    {
+      "code": "EE101",
+      "name": "Circuit Analysis",
+      "department": "Electrical Engineering",
+      "credits": 4,
+      "instructor": "Dr. Priya Venkatesh",
+      "schedule": {"day": "Monday, Wednesday, Friday", "time": "10:00 AM - 11:00 AM", "room": "EE-101"},
+      "description": "Fundamental circuit analysis techniques including Kirchhoff's laws, Thevenin/Norton theorems, and AC analysis.",
+      "prerequisites": [],
+      "semester": "Fall 2026",
+      "max_enrollment": 100,
+      "current_enrollment": 92
+    },
+    {
+      "code": "EE201",
+      "name": "Digital Electronics",
+      "department": "Electrical Engineering",
+      "credits": 4,
+      "instructor": "Prof. Gopal Rao",
+      "schedule": {"day": "Tuesday, Thursday", "time": "9:00 AM - 10:30 AM", "room": "EE-201"},
+      "description": "Boolean algebra, combinational and sequential circuits, flip-flops, counters, registers, and FPGA introduction.",
+      "prerequisites": ["EE101"],
+      "semester": "Fall 2026",
+      "max_enrollment": 80,
+      "current_enrollment": 74
+    },
+    {
+      "code": "EE301",
+      "name": "Signals and Systems",
+      "department": "Electrical Engineering",
+      "credits": 4,
+      "instructor": "Dr. Priya Venkatesh",
+      "schedule": {"day": "Monday, Wednesday", "time": "2:00 PM - 3:30 PM", "room": "EE-301"},
+      "description": "Continuous and discrete-time signals, Fourier series and transform, Laplace transform, and LTI systems.",
+      "prerequisites": ["MA201"],
+      "semester": "Fall 2026",
+      "max_enrollment": 70,
+      "current_enrollment": 62
+    },
+    {
+      "code": "MA101",
+      "name": "Calculus and Linear Algebra",
+      "department": "Mathematics",
+      "credits": 4,
+      "instructor": "Prof. Anand Sharma",
+      "schedule": {"day": "Monday, Wednesday, Friday", "time": "8:00 AM - 9:00 AM", "room": "MA-101"},
+      "description": "Single and multivariable calculus, vector spaces, linear transformations, eigenvalues, and applications.",
+      "prerequisites": [],
+      "semester": "Fall 2026",
+      "max_enrollment": 150,
+      "current_enrollment": 142
+    },
+    {
+      "code": "MA201",
+      "name": "Probability and Statistics",
+      "department": "Mathematics",
+      "credits": 3,
+      "instructor": "Dr. Lakshmi Narayanan",
+      "schedule": {"day": "Tuesday, Thursday", "time": "8:00 AM - 9:30 AM", "room": "MA-201"},
+      "description": "Probability theory, random variables, distributions, hypothesis testing, regression analysis, and Bayesian inference.",
+      "prerequisites": ["MA101"],
+      "semester": "Fall 2026",
+      "max_enrollment": 120,
+      "current_enrollment": 110
+    },
+    {
+      "code": "MA301",
+      "name": "Discrete Mathematics",
+      "department": "Mathematics",
+      "credits": 3,
+      "instructor": "Prof. Anand Sharma",
+      "schedule": {"day": "Monday, Wednesday", "time": "9:00 AM - 10:30 AM", "room": "MA-301"},
+      "description": "Logic, sets, relations, functions, graph theory, combinatorics, and number theory with applications to CS.",
+      "prerequisites": ["MA101"],
+      "semester": "Fall 2026",
+      "max_enrollment": 100,
+      "current_enrollment": 85
+    },
+    {
+      "code": "PH101",
+      "name": "Engineering Physics",
+      "department": "Physics",
+      "credits": 4,
+      "instructor": "Dr. Kavitha Nair",
+      "schedule": {"day": "Tuesday, Thursday", "time": "10:00 AM - 11:30 AM", "room": "PH-101"},
+      "description": "Mechanics, waves, optics, thermodynamics, electromagnetism, and introduction to quantum mechanics.",
+      "prerequisites": [],
+      "semester": "Fall 2026",
+      "max_enrollment": 130,
+      "current_enrollment": 118
+    },
+    {
+      "code": "PH201",
+      "name": "Quantum Mechanics",
+      "department": "Physics",
+      "credits": 3,
+      "instructor": "Dr. Kavitha Nair",
+      "schedule": {"day": "Monday, Wednesday, Friday", "time": "11:00 AM - 12:00 PM", "room": "PH-201"},
+      "description": "Wave-particle duality, Schrödinger equation, operators, angular momentum, spin, and hydrogen atom.",
+      "prerequisites": ["PH101", "MA101"],
+      "semester": "Fall 2026",
+      "max_enrollment": 60,
+      "current_enrollment": 45
+    },
+    {
+      "code": "ME101",
+      "name": "Engineering Mechanics",
+      "department": "Mechanical Engineering",
+      "credits": 4,
+      "instructor": "Prof. Sanjay Gupta",
+      "schedule": {"day": "Monday, Wednesday, Friday", "time": "10:00 AM - 11:00 AM", "room": "ME-101"},
+      "description": "Statics, dynamics, equilibrium of rigid bodies, friction, kinematics, and kinetics of particles.",
+      "prerequisites": [],
+      "semester": "Fall 2026",
+      "max_enrollment": 100,
+      "current_enrollment": 88
+    },
+    {
+      "code": "ME201",
+      "name": "Thermodynamics",
+      "department": "Mechanical Engineering",
+      "credits": 4,
+      "instructor": "Dr. Ravi Shankar",
+      "schedule": {"day": "Tuesday, Thursday", "time": "2:00 PM - 3:30 PM", "room": "ME-201"},
+      "description": "Laws of thermodynamics, entropy, enthalpy, heat engines, refrigeration cycles, and gas mixtures.",
+      "prerequisites": ["PH101"],
+      "semester": "Fall 2026",
+      "max_enrollment": 80,
+      "current_enrollment": 72
+    },
+    {
+      "code": "ME301",
+      "name": "Fluid Mechanics",
+      "department": "Mechanical Engineering",
+      "credits": 3,
+      "instructor": "Prof. Sanjay Gupta",
+      "schedule": {"day": "Monday, Wednesday", "time": "3:00 PM - 4:30 PM", "room": "ME-301"},
+      "description": "Fluid properties, hydrostatics, Bernoulli's equation, viscous flow, boundary layers, and turbulence.",
+      "prerequisites": ["ME101", "MA101"],
+      "semester": "Fall 2026",
+      "max_enrollment": 70,
+      "current_enrollment": 58
+    },
+    {
+      "code": "HS101",
+      "name": "Technical Communication",
+      "department": "Humanities",
+      "credits": 2,
+      "instructor": "Dr. Nandini Roy",
+      "schedule": {"day": "Friday", "time": "2:00 PM - 4:00 PM", "room": "HS-101"},
+      "description": "Academic and technical writing, presentation skills, research methodology, and professional communication.",
+      "prerequisites": [],
+      "semester": "Fall 2026",
+      "max_enrollment": 100,
+      "current_enrollment": 90
+    },
+    {
+      "code": "HS201",
+      "name": "Economics for Engineers",
+      "department": "Humanities",
+      "credits": 3,
+      "instructor": "Prof. Vikram Joshi",
+      "schedule": {"day": "Tuesday, Thursday", "time": "4:00 PM - 5:30 PM", "room": "HS-201"},
+      "description": "Microeconomics, macroeconomics, market structures, cost analysis, and engineering economy for decision making.",
+      "prerequisites": [],
+      "semester": "Fall 2026",
+      "max_enrollment": 90,
+      "current_enrollment": 75
+    },
+    {
+      "code": "CS404",
+      "name": "Software Engineering",
+      "department": "Computer Science",
+      "credits": 3,
+      "instructor": "Prof. Amit Kulkarni",
+      "schedule": {"day": "Tuesday, Thursday", "time": "4:00 PM - 5:30 PM", "room": "LH-404"},
+      "description": "Software development lifecycle, agile methodologies, design patterns, testing strategies, and project management.",
+      "prerequisites": ["CS301"],
+      "semester": "Fall 2026",
+      "max_enrollment": 70,
+      "current_enrollment": 62
+    },
+    {
+      "code": "CS405",
+      "name": "Compiler Design",
+      "department": "Computer Science",
+      "credits": 3,
+      "instructor": "Dr. Meena Sharma",
+      "schedule": {"day": "Monday, Wednesday", "time": "10:00 AM - 11:30 AM", "room": "LH-405"},
+      "description": "Lexical analysis, parsing, syntax-directed translation, intermediate code generation, optimization, and code generation.",
+      "prerequisites": ["CS201", "CS302"],
+      "semester": "Fall 2026",
+      "max_enrollment": 60,
+      "current_enrollment": 48
+    },
+    {
+      "code": "EE401",
+      "name": "Embedded Systems",
+      "department": "Electrical Engineering",
+      "credits": 4,
+      "instructor": "Prof. Gopal Rao",
+      "schedule": {"day": "Monday, Wednesday, Friday", "time": "3:00 PM - 4:00 PM", "room": "EE-401"},
+      "description": "Microcontrollers, interfacing, real-time operating systems, embedded C programming, and IoT applications.",
+      "prerequisites": ["EE201"],
+      "semester": "Fall 2026",
+      "max_enrollment": 50,
+      "current_enrollment": 42
+    },
+    {
+      "code": "CE101",
+      "name": "Engineering Drawing",
+      "department": "Civil Engineering",
+      "credits": 3,
+      "instructor": "Prof. Harish Menon",
+      "schedule": {"day": "Tuesday, Thursday", "time": "9:00 AM - 10:30 AM", "room": "CE-101"},
+      "description": "Orthographic projections, isometric views, sectional views, AutoCAD fundamentals, and engineering graphics.",
+      "prerequisites": [],
+      "semester": "Fall 2026",
+      "max_enrollment": 80,
+      "current_enrollment": 70
+    },
+    {
+      "code": "CE201",
+      "name": "Structural Analysis",
+      "department": "Civil Engineering",
+      "credits": 4,
+      "instructor": "Prof. Harish Menon",
+      "schedule": {"day": "Monday, Wednesday", "time": "11:00 AM - 12:30 PM", "room": "CE-201"},
+      "description": "Analysis of determinate and indeterminate structures, influence lines, moment distribution, and matrix methods.",
+      "prerequisites": ["ME101", "MA101"],
+      "semester": "Fall 2026",
+      "max_enrollment": 60,
+      "current_enrollment": 52
+    }
+  ],
+  "faculty": [
+    {
+      "id": "FAC001",
+      "name": "Dr. Rajesh Iyer",
+      "department": "Computer Science",
+      "designation": "Associate Professor",
+      "email": "rajesh.iyer@campus.edu",
+      "phone": "+91-9876543210",
+      "office": "CS Block, Room 204",
+      "office_hours": "Mon, Wed 3:00 PM - 5:00 PM",
+      "specialization": "Programming Languages, Compiler Design",
+      "courses_teaching": ["CS101"]
+    },
+    {
+      "id": "FAC002",
+      "name": "Dr. Sunita Verma",
+      "department": "Computer Science",
+      "designation": "Assistant Professor",
+      "email": "sunita.verma@campus.edu",
+      "phone": "+91-9876543211",
+      "office": "CS Block, Room 210",
+      "office_hours": "Tue, Thu 1:00 PM - 3:00 PM",
+      "specialization": "Algorithms, Computational Complexity",
+      "courses_teaching": ["CS201"]
+    },
+    {
+      "id": "FAC003",
+      "name": "Prof. Amit Kulkarni",
+      "department": "Computer Science",
+      "designation": "Professor",
+      "email": "amit.kulkarni@campus.edu",
+      "phone": "+91-9876543212",
+      "office": "CS Block, Room 301",
+      "office_hours": "Mon, Fri 10:00 AM - 12:00 PM",
+      "specialization": "Database Systems, Distributed Computing",
+      "courses_teaching": ["CS301", "CS404"]
+    },
+    {
+      "id": "FAC004",
+      "name": "Dr. Meena Sharma",
+      "department": "Computer Science",
+      "designation": "Associate Professor",
+      "email": "meena.sharma@campus.edu",
+      "phone": "+91-9876543213",
+      "office": "CS Block, Room 205",
+      "office_hours": "Wed, Fri 2:00 PM - 4:00 PM",
+      "specialization": "Operating Systems, Systems Programming",
+      "courses_teaching": ["CS302", "CS405"]
+    },
+    {
+      "id": "FAC005",
+      "name": "Dr. Arun Krishnamurthy",
+      "department": "Computer Science",
+      "designation": "Associate Professor",
+      "email": "arun.krishnamurthy@campus.edu",
+      "phone": "+91-9876543214",
+      "office": "CS Block, Room 308",
+      "office_hours": "Tue, Thu 3:00 PM - 5:00 PM",
+      "specialization": "Machine Learning, Deep Learning, Natural Language Processing",
+      "courses_teaching": ["CS401", "CS403"]
+    },
+    {
+      "id": "FAC006",
+      "name": "Prof. Deepak Nair",
+      "department": "Computer Science",
+      "designation": "Professor",
+      "email": "deepak.nair@campus.edu",
+      "phone": "+91-9876543215",
+      "office": "CS Block, Room 302",
+      "office_hours": "Mon, Wed 11:00 AM - 1:00 PM",
+      "specialization": "Computer Networks, Cybersecurity",
+      "courses_teaching": ["CS402"]
+    },
+    {
+      "id": "FAC007",
+      "name": "Dr. Priya Venkatesh",
+      "department": "Electrical Engineering",
+      "designation": "Associate Professor",
+      "email": "priya.venkatesh@campus.edu",
+      "phone": "+91-9876543216",
+      "office": "EE Block, Room 108",
+      "office_hours": "Tue, Thu 11:30 AM - 1:30 PM",
+      "specialization": "Circuit Theory, Signal Processing",
+      "courses_teaching": ["EE101", "EE301"]
+    },
+    {
+      "id": "FAC008",
+      "name": "Prof. Gopal Rao",
+      "department": "Electrical Engineering",
+      "designation": "Professor",
+      "email": "gopal.rao@campus.edu",
+      "phone": "+91-9876543217",
+      "office": "EE Block, Room 201",
+      "office_hours": "Mon, Wed 2:00 PM - 4:00 PM",
+      "specialization": "Digital Electronics, VLSI Design, Embedded Systems",
+      "courses_teaching": ["EE201", "EE401"]
+    },
+    {
+      "id": "FAC009",
+      "name": "Prof. Anand Sharma",
+      "department": "Mathematics",
+      "designation": "Professor",
+      "email": "anand.sharma@campus.edu",
+      "phone": "+91-9876543218",
+      "office": "MA Block, Room 105",
+      "office_hours": "Mon, Wed, Fri 12:00 PM - 1:00 PM",
+      "specialization": "Linear Algebra, Discrete Mathematics, Abstract Algebra",
+      "courses_teaching": ["MA101", "MA301"]
+    },
+    {
+      "id": "FAC010",
+      "name": "Dr. Lakshmi Narayanan",
+      "department": "Mathematics",
+      "designation": "Assistant Professor",
+      "email": "lakshmi.narayanan@campus.edu",
+      "phone": "+91-9876543219",
+      "office": "MA Block, Room 110",
+      "office_hours": "Tue, Thu 10:00 AM - 12:00 PM",
+      "specialization": "Probability Theory, Statistical Inference, Stochastic Processes",
+      "courses_teaching": ["MA201"]
+    },
+    {
+      "id": "FAC011",
+      "name": "Dr. Kavitha Nair",
+      "department": "Physics",
+      "designation": "Associate Professor",
+      "email": "kavitha.nair@campus.edu",
+      "phone": "+91-9876543220",
+      "office": "PH Block, Room 108",
+      "office_hours": "Mon, Fri 3:00 PM - 5:00 PM",
+      "specialization": "Quantum Mechanics, Condensed Matter Physics",
+      "courses_teaching": ["PH101", "PH201"]
+    },
+    {
+      "id": "FAC012",
+      "name": "Prof. Sanjay Gupta",
+      "department": "Mechanical Engineering",
+      "designation": "Professor",
+      "email": "sanjay.gupta@campus.edu",
+      "phone": "+91-9876543221",
+      "office": "ME Block, Room 202",
+      "office_hours": "Tue, Thu 1:00 PM - 3:00 PM",
+      "specialization": "Solid Mechanics, Fluid Dynamics, FEM",
+      "courses_teaching": ["ME101", "ME301"]
+    },
+    {
+      "id": "FAC013",
+      "name": "Dr. Ravi Shankar",
+      "department": "Mechanical Engineering",
+      "designation": "Assistant Professor",
+      "email": "ravi.shankar@campus.edu",
+      "phone": "+91-9876543222",
+      "office": "ME Block, Room 210",
+      "office_hours": "Wed, Fri 10:00 AM - 12:00 PM",
+      "specialization": "Thermodynamics, Heat Transfer, Energy Systems",
+      "courses_teaching": ["ME201"]
+    },
+    {
+      "id": "FAC014",
+      "name": "Dr. Nandini Roy",
+      "department": "Humanities",
+      "designation": "Assistant Professor",
+      "email": "nandini.roy@campus.edu",
+      "phone": "+91-9876543223",
+      "office": "HS Block, Room 104",
+      "office_hours": "Fri 12:00 PM - 2:00 PM",
+      "specialization": "Technical Writing, Linguistics, Communication Studies",
+      "courses_teaching": ["HS101"]
+    },
+    {
+      "id": "FAC015",
+      "name": "Prof. Harish Menon",
+      "department": "Civil Engineering",
+      "designation": "Professor",
+      "email": "harish.menon@campus.edu",
+      "phone": "+91-9876543224",
+      "office": "CE Block, Room 105",
+      "office_hours": "Mon, Wed 4:00 PM - 6:00 PM",
+      "specialization": "Structural Engineering, Earthquake Engineering, CAD",
+      "courses_teaching": ["CE101", "CE201"]
+    }
+  ],
+  "exam_schedule": [
+    {
+      "course_code": "CS101",
+      "course_name": "Introduction to Computer Science",
+      "date": "2026-07-15",
+      "time": "9:00 AM - 12:00 PM",
+      "duration": "3 hours",
+      "venue": "Exam Hall 1",
+      "type": "Midterm"
+    },
+    {
+      "course_code": "CS201",
+      "course_name": "Data Structures and Algorithms",
+      "date": "2026-07-16",
+      "time": "9:00 AM - 12:00 PM",
+      "duration": "3 hours",
+      "venue": "Exam Hall 2",
+      "type": "Midterm"
+    },
+    {
+      "course_code": "CS301",
+      "course_name": "Database Management Systems",
+      "date": "2026-07-17",
+      "time": "2:00 PM - 5:00 PM",
+      "duration": "3 hours",
+      "venue": "Exam Hall 1",
+      "type": "Midterm"
+    },
+    {
+      "course_code": "CS401",
+      "course_name": "Machine Learning",
+      "date": "2026-07-18",
+      "time": "9:00 AM - 12:00 PM",
+      "duration": "3 hours",
+      "venue": "Exam Hall 3",
+      "type": "Midterm"
+    },
+    {
+      "course_code": "MA101",
+      "course_name": "Calculus and Linear Algebra",
+      "date": "2026-07-14",
+      "time": "9:00 AM - 12:00 PM",
+      "duration": "3 hours",
+      "venue": "Exam Hall 1 & 2",
+      "type": "Midterm"
+    },
+    {
+      "course_code": "MA201",
+      "course_name": "Probability and Statistics",
+      "date": "2026-07-14",
+      "time": "2:00 PM - 5:00 PM",
+      "duration": "3 hours",
+      "venue": "Exam Hall 3",
+      "type": "Midterm"
+    },
+    {
+      "course_code": "PH101",
+      "course_name": "Engineering Physics",
+      "date": "2026-07-19",
+      "time": "9:00 AM - 12:00 PM",
+      "duration": "3 hours",
+      "venue": "Exam Hall 1",
+      "type": "Midterm"
+    },
+    {
+      "course_code": "EE101",
+      "course_name": "Circuit Analysis",
+      "date": "2026-07-19",
+      "time": "2:00 PM - 5:00 PM",
+      "duration": "3 hours",
+      "venue": "Exam Hall 2",
+      "type": "Midterm"
+    },
+    {
+      "course_code": "CS201",
+      "course_name": "Data Structures and Algorithms",
+      "date": "2026-06-25",
+      "time": "10:00 AM - 11:00 AM",
+      "duration": "1 hour",
+      "venue": "LH-201",
+      "type": "Quiz"
+    },
+    {
+      "course_code": "CS301",
+      "course_name": "Database Management Systems",
+      "date": "2026-06-26",
+      "time": "11:00 AM - 12:00 PM",
+      "duration": "1 hour",
+      "venue": "LH-301",
+      "type": "Quiz"
+    },
+    {
+      "course_code": "CS101",
+      "course_name": "Introduction to Computer Science",
+      "date": "2026-08-28",
+      "time": "9:00 AM - 12:00 PM",
+      "duration": "3 hours",
+      "venue": "Exam Hall 1",
+      "type": "Final"
+    },
+    {
+      "course_code": "CS201",
+      "course_name": "Data Structures and Algorithms",
+      "date": "2026-08-29",
+      "time": "9:00 AM - 12:00 PM",
+      "duration": "3 hours",
+      "venue": "Exam Hall 2",
+      "type": "Final"
+    },
+    {
+      "course_code": "MA101",
+      "course_name": "Calculus and Linear Algebra",
+      "date": "2026-08-27",
+      "time": "9:00 AM - 12:00 PM",
+      "duration": "3 hours",
+      "venue": "Exam Hall 1 & 2",
+      "type": "Final"
+    },
+    {
+      "course_code": "CS401",
+      "course_name": "Machine Learning",
+      "date": "2026-08-30",
+      "time": "9:00 AM - 12:00 PM",
+      "duration": "3 hours",
+      "venue": "Exam Hall 3",
+      "type": "Final"
+    },
+    {
+      "course_code": "PH101",
+      "course_name": "Engineering Physics",
+      "date": "2026-08-31",
+      "time": "9:00 AM - 12:00 PM",
+      "duration": "3 hours",
+      "venue": "Exam Hall 1",
+      "type": "Final"
+    }
+  ],
+  "academic_calendar": [
+    {
+      "date": "2026-06-15",
+      "event": "Summer Semester Begins",
+      "description": "First day of classes for the Summer 2026 semester. All students must complete registration.",
+      "type": "Registration"
+    },
+    {
+      "date": "2026-06-20",
+      "event": "Last Date for Course Registration",
+      "description": "Final deadline to add or drop courses without penalty for Summer 2026.",
+      "type": "Registration"
+    },
+    {
+      "date": "2026-07-01",
+      "event": "Eid ul-Adha Holiday",
+      "description": "Campus closed for Eid ul-Adha celebrations. No classes or exams scheduled.",
+      "type": "Holiday"
+    },
+    {
+      "date": "2026-07-14",
+      "event": "Midterm Examinations Begin",
+      "description": "Midterm examination week begins. Regular classes suspended during exam period.",
+      "type": "Exam"
+    },
+    {
+      "date": "2026-07-20",
+      "event": "Midterm Examinations End",
+      "description": "Last day of midterm examinations. Regular classes resume from July 21.",
+      "type": "Exam"
+    },
+    {
+      "date": "2026-08-05",
+      "event": "Founder's Day",
+      "description": "University Founder's Day celebrations. Special assembly and cultural programs. Classes after 12 PM cancelled.",
+      "type": "Event"
+    },
+    {
+      "date": "2026-08-15",
+      "event": "Independence Day",
+      "description": "National holiday — Independence Day celebrations. Flag hoisting ceremony at 9 AM in the main ground.",
+      "type": "Holiday"
+    },
+    {
+      "date": "2026-08-22",
+      "event": "Last Day of Classes",
+      "description": "Final day of instruction for Summer 2026. Preparatory leave begins from August 23.",
+      "type": "Event"
+    },
+    {
+      "date": "2026-08-27",
+      "event": "Final Examinations Begin",
+      "description": "End-semester examination period begins. Examination schedule available on the portal.",
+      "type": "Exam"
+    },
+    {
+      "date": "2026-09-05",
+      "event": "Final Examinations End & Teachers' Day",
+      "description": "Last day of final examinations. Teachers' Day celebrations and semester conclusion.",
+      "type": "Exam"
+    }
+  ]
+}
